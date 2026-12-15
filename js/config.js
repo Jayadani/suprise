@@ -1,6 +1,6 @@
 /**
  * Romantic Date Proposal - Configuration
- * Specially customized for Rabbit (Raisa) & Rakib Hassan Dipu
+ * Specially customized for Cutie❤️ (Cutie❤️) & Jay
  */
 const DATE_APP_CONFIG = {
   // Default names
@@ -23,26 +23,26 @@ const DATE_APP_CONFIG = {
   pleadingTexts: {
     en: [
       "No 🙈",
-      "Are you sure, Rabbit? 🥺",
+      "Are you sure, Cutie❤️? 🥺",
       "Really sure? 💔",
-      "Think again, Raisa! 😭",
-      "Rabbit pleaseee! 🐰🌹",
-      "Don't break Dipu's heart! 😿",
+      "Think again, Cutie❤️! 😭",
+      "Cutie❤️ pleaseee! 🐰🌹",
+      "Don't break Jay's heart! 😿",
       "Look at the big YES! 👉👈",
       "You can't catch me! 😜",
       "Wrong answer! Try again 💖",
-      "Dipu will be super sad... 😢",
+      "Jay will be super sad... 😢",
       "Give it another thought! ✨",
       "Still No? Impossible! 🙈",
       "Just click YES already! 🥰"
     ],
     bn: [
       "না 🙈",
-      "সত্যি বলছো, র‍্যাবিট? 🥺",
+      "সত্যি বলছো, Cutie❤️? 🥺",
       "আর একবার ভেবে দেখো! 💔",
-      "এমন করোনা রাইসা প্লিজ! 😭",
-      "আমার আদরের র‍্যাবিট রাজি হয়ে যাও! 🐰🌹",
-      "দীপুর মন ভেঙে দিও না! 😿",
+      "এমন করোনা Cutie❤️ প্লিজ! 😭",
+      "আমার আদরের Cutie❤️ রাজি হয়ে যাও! 🐰🌹",
+      "Jay মন ভেঙে দিও না! 😿",
       "হ্যাঁ বাটনটা কত সুন্দর দেখো! 👉👈",
       "আমাকে তো ধরতেই পারবা না! 😜",
       "ভুল উত্তর! আবার ট্রাই করো 💖",
@@ -61,7 +61,7 @@ const DATE_APP_CONFIG = {
     { id: "sushi", title: "Sushi & Ramen 🍣", desc: "Cozy Japanese delicacies" },
     { id: "pasta", title: "Creamy Pasta 🍝", desc: "Rich alfredo or spicy arrabbiata" },
     { id: "fuchka", title: "Fuchka & Street Food 🍢", desc: "Spicy, tangy & mouthwatering" },
-    { id: "dessert", title: "Ice Cream & Waffles 🍨", desc: "Sweet treats for my sweet Rabbit" },
+    { id: "dessert", title: "Ice Cream & Waffles 🍨", desc: "Sweet treats for my sweet Cutie❤️" },
     { id: "bbq", title: "Grilled BBQ / Kebab 🍢", desc: "Smoky goodness & naan" },
     { id: "surprise", title: "Surprise Me! 🎁", desc: "You pick whatever you crave" }
   ],
