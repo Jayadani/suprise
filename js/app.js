@@ -7,7 +7,7 @@ const I18N = {
   en: {
     letterTitle: "A Secret Letter For You 💌",
     letterSubtitle: "Tap the envelope to open...",
-    letterBody: "Hey {crushName}, you make everyday a little brighter and sweeter. I have a very special question to ask you... - Dipu 🌹",
+    letterBody: "Hey {crushName}, you make everyday a little brighter and sweeter. I have a very special question to ask you... - Jay 🌹",
     openLetterBtn: "Open Letter ✨",
     proposalQuestion: "Will you go on a date with me? 💖",
     yesBtn: "YES! Absolutely 🥰",
@@ -107,7 +107,7 @@ const I18N = {
 class DateApp {
   constructor() {
     this.currentStep = 0; // 0: Letter, 1: Proposal, 2: Celebration, 3: Date, 4: Food, 5: Activities, 6: Outfit, 7: Ticket
-    this.language = localStorage.getItem("date_app_lang") || DATE_APP_CONFIG.defaultLanguage || "en";
+    this.language = "en";
     window.currentLanguage = this.language;
 
     let storedCrush = localStorage.getItem("date_crush_name");
@@ -241,7 +241,7 @@ class DateApp {
       saveSettings.addEventListener("click", () => {
         this.state.crushName = document.getElementById("cfg-crush-name").value.trim() || "Pookie";
         this.state.senderName = document.getElementById("cfg-sender-name").value.trim() || "Your Secret Admirer";
-        this.state.whatsappNumber = document.getElementById("cfg-wp-number").value.trim() || "8801734738311";
+        this.state.whatsappNumber = document.getElementById("cfg-wp-number").value.trim() || "919324534974";
 
         localStorage.setItem("date_crush_name", this.state.crushName);
         localStorage.setItem("date_sender_name", this.state.senderName);
@@ -639,9 +639,9 @@ class DateApp {
 
   generateTicket() {
     // Passenger & Sender
-    const passengerDisplay = this.state.crushName.includes("Raisa")
+    const passengerDisplay = this.state.crushName.includes("Cutie❤️")
       ? `${this.state.crushName} ❤️ ${this.state.senderName}`
-      : `${this.state.crushName} (Raisa) ❤️ ${this.state.senderName}`;
+      : `${this.state.crushName} (Cutie❤️) ❤️ ${this.state.senderName}`;
     document.getElementById("ticket-passenger").innerText = passengerDisplay;
 
     // Date & Time
@@ -683,11 +683,11 @@ class DateApp {
   }
 
   getFormattedNumber() {
-    let num = (this.state.whatsappNumber || "8801734738311").replace(/[^0-9]/g, "");
+    let num = (this.state.whatsappNumber || "919324534974").replace(/[^0-9]/g, "");
     if (num.startsWith("01") && num.length === 11) {
       num = "88" + num;
     }
-    if (!num) num = "8801734738311";
+    if (!num) num = "919324534974";
     return num;
   }
 
@@ -700,9 +700,9 @@ class DateApp {
         `দীপু, খুব তাড়াতাড়ি আমাদের মিষ্টি ডেট হচ্ছে! 🥰✨`;
     }
     return `💖 *DATE PROPOSAL ACCEPTED!* 🐰🥰✨\n\n` +
-      `Hey Dipu! I just clicked *YES* to your date proposal! 🌹\n` +
-      `From: ${this.state.crushName} (Raisa) 🐰❤️\n` +
-      `To: ${this.state.senderName} (Dipu)\n\n` +
+      `Hey Jay! I just clicked *YES* to your date proposal! 🌹\n` +
+      `From: ${this.state.crushName} (Cutie❤️) 🐰❤️\n` +
+      `To: ${this.state.senderName} (Jay)\n\n` +
       `Can't wait for our date! 🥰✨`;
   }
 
@@ -737,7 +737,7 @@ class DateApp {
     }
 
     return `🎟️ *OFFICIAL DATE INVITATION ACCEPTED!* 🐰💖\n\n` +
-      `👤 *Couple:* ${this.state.crushName} (Raisa) ❤️ ${this.state.senderName} (Dipu)\n` +
+      `👤 *Couple:* ${this.state.crushName} (Cutie❤️) ❤️ ${this.state.senderName} (Jay)\n` +
       `📅 *When:* ${dateStr} (${timeObj.label})\n` +
       `🍕 *Food:* ${foodNames || "Surprise feast"}\n` +
       `🎡 *Activities:* ${actNames || "Cozy date"}\n` +
