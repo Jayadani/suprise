@@ -701,8 +701,8 @@ class DateApp {
     }
     return `💖 *DATE PROPOSAL ACCEPTED!* 🐰🥰✨\n\n` +
       `Hey Jay! I just clicked *YES* to your date proposal! 🌹\n` +
-      `From: ${this.state.crushName} (Cutie❤️) 🐰❤️\n` +
-      `To: ${this.state.senderName} (Jay)\n\n` +
+      `From: ${this.state.crushName} 🐰❤️\n` +
+      `To: ${this.state.senderName}\n\n` +
       `Can't wait for our date! 🥰✨`;
   }
 
@@ -737,7 +737,7 @@ class DateApp {
     }
 
     return `🎟️ *OFFICIAL DATE INVITATION ACCEPTED!* 🐰💖\n\n` +
-      `👤 *Couple:* ${this.state.crushName} (Cutie❤️) ❤️ ${this.state.senderName} (Jay)\n` +
+      `👤 *Couple:* ${this.state.crushName} ❤️ ${this.state.senderName}\n` +
       `📅 *When:* ${dateStr} (${timeObj.label})\n` +
       `🍕 *Food:* ${foodNames || "Surprise feast"}\n` +
       `🎡 *Activities:* ${actNames || "Cozy date"}\n` +
