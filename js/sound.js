@@ -1,6 +1,6 @@
 /**
  * Romantic Audio & Music Engine
- * Specially customized for Rabbit (Raisa) & Rakib Hassan Dipu
+ * Specially customized for Cutie❤️ (Cutie❤️) & Jay
  * 
  * - Primary: Authentic, slow, sentimental Romantic Piano track (assets/romantic.mp3)
  * - Volume: Gentle fade-in / fade-out, perfectly balanced for romantic ambience
@@ -31,7 +31,7 @@ class SoundEngine {
 
     this.audioElement = document.getElementById("romantic-bgm");
     if (!this.audioElement && typeof Audio !== "undefined") {
-      this.audioElement = new Audio("assets/romantic.mp3");
+      this.audioElement = new Audio("https://raw.githubusercontent.com/rakibdipu/love/main/assets/romantic.mp3");
       this.audioElement.id = "romantic-bgm";
       this.audioElement.preload = "auto";
       this.audioElement.loop = true;
