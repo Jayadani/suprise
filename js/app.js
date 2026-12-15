@@ -110,7 +110,7 @@ class DateApp {
     this.language = "en";
     window.currentLanguage = this.language;
 
-    // Keep the personalised names canonical across devices and clear any older saved duplicates.
+    // Keep personalised names canonical across devices and clear any older saved duplicates.
     const storedCrush = DATE_APP_CONFIG.crushName;
     const storedSender = DATE_APP_CONFIG.senderName;
     localStorage.setItem("date_crush_name", storedCrush);
