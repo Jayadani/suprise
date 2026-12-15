@@ -110,16 +110,11 @@ class DateApp {
     this.language = "en";
     window.currentLanguage = this.language;
 
-    let storedCrush = localStorage.getItem("date_crush_name");
-    let storedSender = localStorage.getItem("date_sender_name");
-    if (!storedCrush || storedCrush === "Pookie") {
-      storedCrush = DATE_APP_CONFIG.crushName;
-      localStorage.setItem("date_crush_name", storedCrush);
-    }
-    if (!storedSender || storedSender === "Your Secret Admirer") {
-      storedSender = DATE_APP_CONFIG.senderName;
-      localStorage.setItem("date_sender_name", storedSender);
-    }
+    // Keep the personalised names canonical across devices and clear any older saved duplicates.
+    const storedCrush = DATE_APP_CONFIG.crushName;
+    const storedSender = DATE_APP_CONFIG.senderName;
+    localStorage.setItem("date_crush_name", storedCrush);
+    localStorage.setItem("date_sender_name", storedSender);
 
     this.state = {
       crushName: storedCrush,
@@ -639,9 +634,7 @@ class DateApp {
 
   generateTicket() {
     // Passenger & Sender
-    const passengerDisplay = this.state.crushName.includes("Cutie❤️")
-      ? `${this.state.crushName} ❤️ ${this.state.senderName}`
-      : `${this.state.crushName} (Cutie❤️) ❤️ ${this.state.senderName}`;
+    const passengerDisplay = `${this.state.crushName} ❤️ ${this.state.senderName}`;
     document.getElementById("ticket-passenger").innerText = passengerDisplay;
 
     // Date & Time
